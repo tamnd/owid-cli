@@ -1,0 +1,10 @@
+title       = "owid"
+baseURL     = "https://owid-cli.tamnd.com/"
+description = "Browse Our World in Data research"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/owid-cli"
